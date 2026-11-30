@@ -9,5 +9,5 @@ maven {
 
 ### Ametrin API (NeoForge)
 ```gradle
-implementation "com.ametrinstudios:ametrin:${minecraft_version}-${ametrin_version}"
+implementation "com.ametrinstudios:ametrin-${minecraft_version}:${ametrin_version}"
 ```
