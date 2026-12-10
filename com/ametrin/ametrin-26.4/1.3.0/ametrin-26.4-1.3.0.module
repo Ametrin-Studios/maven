@@ -1,0 +1,97 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ametrin",
+    "module": "ametrin-26.4",
+    "version": "1.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ametrin-26.4-1.3.0.jar",
+          "url": "ametrin-26.4-1.3.0.jar",
+          "size": 188664,
+          "sha512": "f3ae6f7540feaa462f5aa8f6e09f944d5b9b0201c755543020dc09b7594bc4fc8195594784dfccfa5773571cf15d1813aa0a107e49ed3ff00488ee0e029a01bd",
+          "sha256": "cd76807b760d9507295067815498146db616b68027cee2c95cc98e7d6ed9b001",
+          "sha1": "34e9bbcca989a2d89248d0004300e0d2c061b52e",
+          "md5": "53db0aae94167bf8fb397176aff73fc5"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ametrin-26.4-1.3.0.jar",
+          "url": "ametrin-26.4-1.3.0.jar",
+          "size": 188664,
+          "sha512": "f3ae6f7540feaa462f5aa8f6e09f944d5b9b0201c755543020dc09b7594bc4fc8195594784dfccfa5773571cf15d1813aa0a107e49ed3ff00488ee0e029a01bd",
+          "sha256": "cd76807b760d9507295067815498146db616b68027cee2c95cc98e7d6ed9b001",
+          "sha1": "34e9bbcca989a2d89248d0004300e0d2c061b52e",
+          "md5": "53db0aae94167bf8fb397176aff73fc5"
+        }
+      ]
+    },
+    {
+      "name": "interfaceInjectionDataElements",
+      "attributes": {
+        "org.gradle.category": "interfaceinjection"
+      },
+      "files": [
+        {
+          "name": "ametrin-26.4-1.3.0-interfaceinjection.json",
+          "url": "ametrin-26.4-1.3.0-interfaceinjection.json",
+          "size": 447,
+          "sha512": "dc13e3e634f87a2fea01e3fe2dbdf83ecb54c75bd9e2535c94f7e67b3eb98d0f4f1fb95eed6ff860b6dc5b9ee586e71cd758b353372d87755150c7f9393df86f",
+          "sha256": "4b3d57ff294912d63bf92cb22555cd8582cdccf17acf35beedec0907e4c51035",
+          "sha1": "225654bec9d99f9cbc0f334e82b28d5d8683fd3f",
+          "md5": "c35245dfcea8b5cd77d5f449480d390b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ametrin-26.4-1.3.0-sources.jar",
+          "url": "ametrin-26.4-1.3.0-sources.jar",
+          "size": 87264,
+          "sha512": "06b59d296f79ac4acfb81027d8aa1519c4fc5e3b19c6563336338fbd080106875151da6b4a840f21741b9049e7cd09d4b3298c8036a9cef349964769c5e31807",
+          "sha256": "1588a5be703ce477f65630169c149b5e80332889db28c45c8c6d83ba93d1999c",
+          "sha1": "2f86f0446ef5e84103aa3d380e9cc48bf48650c5",
+          "md5": "d1e1b85aee47d6eedc2887405458f873"
+        }
+      ]
+    }
+  ]
+}
