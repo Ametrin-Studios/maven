@@ -3,11 +3,12 @@
   <groupId>com.ametrin</groupId>
   <artifactId>ametrin_structures-26.3</artifactId>
   <versioning>
-    <latest>0.4.2-beta</latest>
-    <release>0.4.2-beta</release>
+    <latest>0.5.0-beta</latest>
+    <release>0.5.0-beta</release>
     <versions>
       <version>0.4.2-beta</version>
+      <version>0.5.0-beta</version>
     </versions>
-    <lastUpdated>20261222154602</lastUpdated>
+    <lastUpdated>20261223193249</lastUpdated>
   </versioning>
 </metadata>
