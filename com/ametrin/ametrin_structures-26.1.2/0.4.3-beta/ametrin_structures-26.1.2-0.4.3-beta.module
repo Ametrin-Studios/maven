@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ametrin",
+    "module": "ametrin_structures-26.1.2",
+    "version": "0.4.3-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ametrin_structures-26.1.2-0.4.3-beta.jar",
+          "url": "ametrin_structures-26.1.2-0.4.3-beta.jar",
+          "size": 799860,
+          "sha512": "7edb4faa7ac092dbf71f445184921646244ec52ebadd560ca9622c97d63d0e2bf83d447f63e43bc9dbfb189f3f8708e7e09ef7b3c2bed7421b1f2db842cea1e8",
+          "sha256": "5e4418d2e11b1de6c27768d5d98572c757e34b2a30b4da54a2b5b05d2d9dca4c",
+          "sha1": "39d5a8b292ff6825fc6182697fa1c29ef78f2dcf",
+          "md5": "6cf8378b45d006274ae74b53ffdf1705"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ametrin_structures-26.1.2-0.4.3-beta.jar",
+          "url": "ametrin_structures-26.1.2-0.4.3-beta.jar",
+          "size": 799860,
+          "sha512": "7edb4faa7ac092dbf71f445184921646244ec52ebadd560ca9622c97d63d0e2bf83d447f63e43bc9dbfb189f3f8708e7e09ef7b3c2bed7421b1f2db842cea1e8",
+          "sha256": "5e4418d2e11b1de6c27768d5d98572c757e34b2a30b4da54a2b5b05d2d9dca4c",
+          "sha1": "39d5a8b292ff6825fc6182697fa1c29ef78f2dcf",
+          "md5": "6cf8378b45d006274ae74b53ffdf1705"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ametrin_structures-26.1.2-0.4.3-beta-sources.jar",
+          "url": "ametrin_structures-26.1.2-0.4.3-beta-sources.jar",
+          "size": 279843,
+          "sha512": "871f4952fd5b2f36341b539e7111a841afa357917d222e15d48b0759009046cfeb88bb3a7e35393fd7c5487139cd9952e3236e14fed1aa90f5fe09773a0153d9",
+          "sha256": "b56339e853c5beb0e83a932465e5875811cbae737bbae8f7aeceefa216100ecc",
+          "sha1": "812680a99f0b170f38f767d97a9e7bb54af315a2",
+          "md5": "72bb500b494002eb00cbc64985367b9e"
+        }
+      ]
+    }
+  ]
+}
